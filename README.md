@@ -1,3 +1,5 @@
-# Netflix
+# Movie streaming
 
-Netflix clone using html css and bootstrap
+movies streaming clone using html css and bootstrap.
+only for educational purpose.
+
