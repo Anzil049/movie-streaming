@@ -1,0 +1,112 @@
+.bgimg {
+    background-image: url(https://assets.nflxext.com/ffe/siteui/vlv3/258d0f77-2241-4282-b613-8354a7675d1a/web/IN-en-20250721-TRIFECTA-perspective_cadc8408-df6e-4313-a05d-daa9dcac139f_large.jpg);
+    background-color: rgba(0, 0, 0, 0.7);
+    background-blend-mode: multiply;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    width: 100%;
+}
+
+
+
+body {
+    overflow-x: hidden;
+}
+.font{
+    width: 100%;
+    height: 80vh;
+    
+}
+ .form-control::placeholder {
+            color: rgb(255, 255, 255);
+            opacity: 1; 
+}
+
+.part{
+
+    width:100%;
+    height: fit-content;
+    background-color: black;
+
+}
+
+  .curve-divider {
+        position: relative;
+        width: 100%;
+        height: 60px; /* adjust curve height */
+        background: #000; /* background after curve */
+        overflow: hidden;
+      }
+
+      /* Gradient arc */
+      .curve-divider::before {
+        content: "";
+        position: absolute;
+        left: -10%;
+        width: 120%;
+        height: 160px;
+        top: -120px;
+        background: linear-gradient(to right, #ff0000, #ff007a); /* red to pink */
+        border-radius: 50%;
+        z-index: 1;
+      }
+
+      /* Overlay dark arc to cut the middle */
+      .curve-divider::after {
+        content: "";
+        position: absolute;
+        left: -10%;
+        width: 120%;
+        height: 150px;
+        top: -115px;
+        background: #0b0b1a; /* dark navy (NOT black) */
+        border-radius: 50%;
+        z-index: 2;
+      }
+      .overlay {
+      
+        padding: 60px 20px;
+      }
+    .form-container {
+      max-width: 800px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .form-control {
+      background-color: transparent;
+      color: white;
+      border: 1px solid #ccc;
+      height: 60px;
+    }
+    .btn-start {
+      background-color: #e50914;
+      color: white;
+      font-weight: bold;
+      height: 60px;
+      white-space: nowrap;
+    }
+    .btn-start:hover {
+      background-color: #f6121d;
+    }
+    
+    .carder{
+      background: linear-gradient(135deg,#1a1a2e 0%,#16213e 40%,#2d1b69 70%,#4a1a5c 85%,#6d1b7b 100%);
+      height: 290px;
+    }
+        .accordion-button:focus {
+        box-shadow:none;
+        border-bottom:2px solid #000000;
+        color: white;
+
+    }
+    .accordion-button{
+      color:white;
+    }
+    .footer{
+      height: fit-content;
+      width: 100%;
+      background-color: #000;
+      
+    }
+
